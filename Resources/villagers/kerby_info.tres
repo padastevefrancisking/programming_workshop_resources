@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Villager" format=3 uid="uid://c0eigkm4qi6ku"]
+
+[ext_resource type="Script" uid="uid://cph5gh8w6jfjo" path="res://Resources/Base/villager.gd" id="1_fxeey"]
+
+[resource]
+script = ExtResource("1_fxeey")
+name = "Kerby"
+profession = "8080"
+age = 67
+metadata/_custom_type_script = "uid://cph5gh8w6jfjo"

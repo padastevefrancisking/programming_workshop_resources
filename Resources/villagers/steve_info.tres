@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Villager" format=3 uid="uid://denmi0lm05lgl"]
+
+[ext_resource type="Script" uid="uid://cph5gh8w6jfjo" path="res://Resources/Base/villager.gd" id="1_rmobh"]
+
+[resource]
+script = ExtResource("1_rmobh")
+name = "Steve"
+profession = "Jester"
+age = 20
+metadata/_custom_type_script = "uid://cph5gh8w6jfjo"

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bmqajdo74v2dq"]
+
+[ext_resource type="Script" uid="uid://bikkm2umt7yok" path="res://Scripts/row_information.gd" id="1_8vc5n"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67vsi"]
+bg_color = Color(0.14901961, 0.14901961, 0.7294118, 1)
+
+[node name="RowInformation" type="VBoxContainer" unique_id=686650255 node_paths=PackedStringArray("name_label", "profession_label", "age_label")]
+offset_right = 812.0
+offset_bottom = 77.0
+script = ExtResource("1_8vc5n")
+name_label = NodePath("Panel/Sections/Name Label")
+profession_label = NodePath("Panel/Sections/Profession Label")
+age_label = NodePath("Panel/Sections/Age Label")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=7466609]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_67vsi")
+
+[node name="Sections" type="HBoxContainer" parent="Panel" unique_id=1908410153]
+layout_mode = 2
+
+[node name="Name Label" type="Label" parent="Panel/Sections" unique_id=545911702]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Name: "
+vertical_alignment = 1
+
+[node name="Profession Label" type="Label" parent="Panel/Sections" unique_id=1814181701]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Profession:"
+vertical_alignment = 1
+
+[node name="Age Label" type="Label" parent="Panel/Sections" unique_id=2009425514]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Age:"
+vertical_alignment = 1

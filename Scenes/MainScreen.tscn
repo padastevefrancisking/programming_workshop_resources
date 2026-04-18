@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bkux0iw3upe10"]
+
+[ext_resource type="Script" uid="uid://brhrg52bp7qkt" path="res://Scripts/main_screen.gd" id="1_s7h0p"]
+[ext_resource type="PackedScene" uid="uid://bmqajdo74v2dq" path="res://Scenes/RowInformation.tscn" id="2_ewbgq"]
+
+[node name="MainScreen" type="CanvasLayer" unique_id=897897972 node_paths=PackedStringArray("list_container")]
+script = ExtResource("1_s7h0p")
+list_container = NodePath("Main Panel/MarginContainer/VBoxContainer")
+row_template = ExtResource("2_ewbgq")
+villagers_dir = "res://Resources/villagers/"
+
+[node name="Main Panel" type="PanelContainer" parent="." unique_id=545076413]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Main Panel" unique_id=1360626611]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Main Panel/MarginContainer" unique_id=1611896387]
+layout_mode = 2
